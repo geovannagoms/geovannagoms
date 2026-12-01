@@ -1,1 +1,1 @@
-![Resumo do perfil](github-banner.svg)
+![resumo do perfil](github-banner.svg)
