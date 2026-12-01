@@ -1,5 +1,3 @@
-# Prazer, eu sou a Geovanna!
-
 Sou estudante e desenvolvedora Front-End em formação, atualmente focada em construir uma base sólida em desenvolvimento web e evoluir gradualmente para Full-Stack.
 
 Tenho trabalhado principalmente com HTML, CSS e JavaScript, além de Git, GitHub e Supabase. Gosto especialmente de transformar ideias próprias em projetos reais e aprender tecnologia através da prática.
@@ -31,7 +29,3 @@ O projeto reúne perfis, publicações, memories, grupos, guestbook e outras for
 - JavaScript
 - Desenvolvimento web
 - Integração com backend e bancos de dados
-
-##  Próximos objetivos
-
-Aprofundar meus conhecimentos em JavaScript, aprender TypeScript e React e, posteriormente, avançar para desenvolvimento Back-End e Full-Stack.
